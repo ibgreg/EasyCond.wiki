@@ -1,1 +1,0 @@
-Omae wa mou shindeiru
