@@ -16,6 +16,7 @@ Para desenvolver e executar o projeto EasyCond no Windows, será necessário ins
 ![](https://i.imgur.com/FaUL3il.png)
 
 3. Em seguida, será aberta a tela de instalação do JRE. Mantenha o diretório padrão do instalador e clique em **Próximo**.
+
 ![](https://i.imgur.com/R1WRDzA.png)
 
 4. Após o término da instalação da JRE, clique em **Close** para concluir a instalação do JDK/JRE.
