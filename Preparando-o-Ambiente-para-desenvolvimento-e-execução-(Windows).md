@@ -51,3 +51,45 @@ Com o JDK e o JRE instalados, será necessário configurar as variáveis de ambi
 
 Para verificar se o Java está presente no sistema, abra o **Prompt de Comando (cmd)** e digite o comando `java -version`. Caso seja exibido a informação da versão conforme mostra na imagem abaixo, significa que o Java foi instalado corretamente:
 ![](https://i.imgur.com/y3VwNLj.png)
+
+# Instalação do servidor Apache Tomcat:
+Após baixar o arquivo **ZIP** do Apache Tomcat 8.5 (ver tópico **Requisitos**), extraia-o na raiz do Disco Local (`C:\`):
+![](https://i.imgur.com/qS7Aazp.png)
+
+### Configuração das variáveis de ambiente:
+Assim como o Java, o Apache Tomcat precisa da adição de Variáveis de Ambiente para o seu funcionamento. Para adicionar, repita os **passos 1 a 3** no subtópico **Configuração das variáveis de ambiente** do item **Instalação do JDK/JRE**.
+
+Adicione as seguintes variáveis:
+
+* **Nome da variável:** `CATALINA_HOME`
+* **Valor da variável:** Diretório onde o Tomcat foi extraído (`C:\apache-tomcat-8.5.31`)
+![](https://i.imgur.com/SSoJdjt.png)
+* **Nome da variável:** `CATALINA_OPTS`
+* **Valor da variável:** `-Xms256m -Xmx1024m`
+
+![](https://i.imgur.com/Zcthg83.png)
+
+Clique em **OK** em todas as telas para salvar as configurações 
+
+### Configurações adicionais
+* **Alterando o timeout do servidor:**
+
+Dependendo das especificações do PC onde será executado, o projeto poderá demorar para iniciar no Tomcat. Para resolver esse problema, recomendamos o aumento do tempo de timeout da sessão seguindo os procedimentos abaixo:
+
+1. No diretório do Tomcat, entre na pasta **conf** e abra o arquivo **web.xml** com um editor de texto (de preferência o [Notepad++](https://notepad-plus-plus.org/)).
+![](https://i.imgur.com/xga0TUY.png)
+
+2. Localize no arquivo (Ctrl+F) a variável `<session-config>` e na variável `<session-timeout>`, substitua o valor `30` por um valor entre 45 a 60. Salve o arquivo para finalizar as alterações.
+![](https://i.imgur.com/TRAfzF5.png)
+
+### Testando a instalação do Tomcat:
+Para testar o servidor, abra a pasta **bin** no diretório do Tomcat e execute o arquivo **startup.bat**:
+![](https://i.imgur.com/3OaR3Q4.png)
+
+Será aberta uma tela do Prompt de Comando. Na primeira execução, aparecerá também uma tela de bloqueio do Firewall do Windows. Clique em **Permitir acesso** para continuar a inicialização do servidor. A mensagem `Server startup in XXXXms` deverá aparecer ao final do log:
+![](https://i.imgur.com/MGMFsve.png)
+
+Abra o seu navegador de internet e acesse o endereço `http://localhost:8080`. Se aparecer a página na imagem abaixo, significa que o Tomcat está funcionando com sucesso:
+![](https://i.imgur.com/zcyEqw9.png)
+
+Para encerrar o servidor do Apache Tomcat, execute o arquivo **shutdown.bat**
