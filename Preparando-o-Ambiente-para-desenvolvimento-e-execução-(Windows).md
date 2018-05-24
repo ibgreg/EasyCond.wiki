@@ -1,5 +1,4 @@
 # Requisitos:
-***
 Para desenvolver e executar o projeto EasyCond no Windows, será necessário instalar os seguintes itens:
 
 * Java Development Kit/Java Runtime Environment v1.8 ([32-bits](http://download.oracle.com/otn-pub/java/jdk/8u172-b11/a58eab1ec242421181065cdc37240b08/jdk-8u172-windows-i586.exe)/[64-bits](http://download.oracle.com/otn-pub/java/jdk/8u172-b11/a58eab1ec242421181065cdc37240b08/jdk-8u172-windows-x64.exe))
