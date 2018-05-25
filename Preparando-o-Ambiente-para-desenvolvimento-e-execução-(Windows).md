@@ -188,6 +188,7 @@ Depois de instalado o MySQL Server, será necessário instalar o MySQL Workbench
 ![](https://i.imgur.com/dMdLsxp.png)
 
 3. Verifique se o diretório está configurado para ser instalado em `C:\Program Files\...` e clique em **Next**.
+
 ![](https://i.imgur.com/gKD86Md.png)
 
 4. Selecione a opção **Complete** para instalar todo o conteúdo necessário do MySQL Workbench e clique em **Next** para iniciar a instalação.
@@ -195,6 +196,7 @@ Depois de instalado o MySQL Server, será necessário instalar o MySQL Workbench
 ![](https://i.imgur.com/q54Ov7e.png)
 
 5. A instalação do MySQL Workbench foi concluída. Clique em **Finish** para fechar o instalador e executar o Workbench.
+
 ![](https://i.imgur.com/wbka6E1.png)
 
 ### Entrando na conexão do MySQL Server no Workbench: 
