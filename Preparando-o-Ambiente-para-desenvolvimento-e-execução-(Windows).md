@@ -93,3 +93,53 @@ Abra o seu navegador de internet e acesse o endereço `http://localhost:8080`. S
 ![](https://i.imgur.com/zcyEqw9.png)
 
 Para encerrar o servidor do Apache Tomcat, execute o arquivo **shutdown.bat**
+
+# Instalação da IDE Eclipse Oxygen: 
+A IDE utilizada para o desenvolvimento e execução do EasyCond é a **Eclipse Oxygen for Java EE**. O processo de instalação é o mesmo do Tomcat: extrair o arquivo ZIP baixado na seção **Requisitos**. No caso do Eclipse, você pode escolher o diretório onde os arquivos da IDE serão armazenados. 
+
+1. Para abrir a IDE, execute o arquivo **eclipse.exe** disponível no diretório.
+![](https://i.imgur.com/Wo3IplP.png) 
+
+2. Será exibido uma tela para escolher o diretório do seu workspace. Por padrão o Eclipse cria o diretório **eclipse-workspace**, mas você poderá alterar para uma outra pasta digitando ou escolhendo o seu diretório pelo botão **Browse**. Após escolher o diretório do seu workspace, marque a opção **Use this as the default** para defini-lo como workspace padrão e clique em **Launch**.
+![]( https://i.imgur.com/6uBGVQF.png)
+
+3. Depois de carregada a IDE, será exibida uma tela de boas-vindas na primeira execução. Desmarque a opção **Always show Welcome at start up** e feche a aba **Welcome** para entrar na perspectiva de desenvolvimento do Eclipse. 
+![](https://i.imgur.com/NkEOYjy.png)
+
+### Integrando o Apache Tomcat com o Eclipse: 
+
+Com o ambiente de desenvolvimento do Eclipse pronto, é hora de adicionar o servidor do Tomcat para poder enviar e executar o projeto EasyCond diretamente na IDE. 
+
+1. Clique na aba **Servers** (localizada na parte inferior do Eclipse) e em seguida clique no link disponível para adicionar um servidor. 
+![](https://i.imgur.com/FO8Tjtk.png) 
+
+2. Na tela **New Server** pesquise por **tomcat**, selecione a opção **Tomcat v8.5 Server** na lista e clique em **Next**.
+![](https://i.imgur.com/jlPIpZA.png) 
+
+3. No campo **Tomcat installation directory** digite ou selecione pelo **Browse** o diretório onde o Tomcat 8.5 está instalado (instalado em `C:\apache-tomcat-8.5.31`) e no campo JRE, altere para a JRE instalada no Windows (`jre1.8.0_XXX`). Clique em **Finish** para concluir.
+![](https://i.imgur.com/7EERyx6.png)
+
+4. Concluído o processo, o servidor do Tomcat 8.5 estará disponível para execução na aba **Servers**.
+![](https://i.imgur.com/yqbruQj.png)
+
+### Configurando a quantidade de memória disponível para uso do Tomcat no Eclipse: 
+
+1. Clique duas vezes no servidor **Tomcat v8.5** na aba **Servers**. 
+
+2. Será aberta a tela **Overview** com todas as configurações do servidor. Na categoria **General Information**, clique no link **Open launch configuration**. 
+![](https://i.imgur.com/d2XcV1j.png)
+
+3. Na aba **Arguments**, adicione ao final do campo **VM Arguments** o parâmetro `-Xms256m -Xmx1024m` e clique em OK para salvar a configuração de memória para o Tomcat no Eclipse. 
+
+![](https://i.imgur.com/BtkJ78y.png)
+
+### Testando o servidor Tomcat no Eclipse: 
+
+Para iniciar o servidor Tomcat no Eclipse, clique no botão **Debug** ou **Start** disponíveis no canto superior-direito da aba **Servers** (marcados em vermelho na imagem):
+ ![](https://i.imgur.com/kzBrJmA.png)
+
+Durante o processo de inicialização, o Eclipse automaticamente alternará para a aba **Console** exibindo o log de inicialização do Tomcat. Após a exibição da mensagem `Server startup in XXXX ms`, a IDE retornará para a aba **Servers** e o servidor **Tomcat v8.5** será exibido com o estado **Started, Synchronized** (em modo debug, será exibido o estado **Debugging, Synchronized**), indicando que o servidor está executando normalmente: 
+![](https://i.imgur.com/yTx0LF1.png)
+![](https://i.imgur.com/TayA44Z.png)
+
+Para parar o servidor, clique no botão **Stop** no canto superior-direito (icone vermelho) 
