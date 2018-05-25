@@ -114,6 +114,7 @@ Com o ambiente de desenvolvimento do Eclipse pronto, é hora de adicionar o serv
 ![](https://i.imgur.com/FO8Tjtk.png) 
 
 2. Na tela **New Server** pesquise por **tomcat**, selecione a opção **Tomcat v8.5 Server** na lista e clique em **Next**.
+
 ![](https://i.imgur.com/jlPIpZA.png) 
 
 3. No campo **Tomcat installation directory** digite ou selecione pelo **Browse** o diretório onde o Tomcat 8.5 está instalado (instalado em `C:\apache-tomcat-8.5.31`) e no campo JRE, altere para a JRE instalada no Windows (`jre1.8.0_XXX`). Clique em **Finish** para concluir.
