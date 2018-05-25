@@ -144,3 +144,67 @@ Durante o processo de inicialização, o Eclipse automaticamente alternará para
 ![](https://i.imgur.com/TayA44Z.png)
 
 Para parar o servidor, clique no botão **Stop** no canto superior-direito (icone vermelho) 
+
+# Instalação e configuração do MySQL Server
+1. Faça o download do instalador do MySQL Server disponível na seção **Requisitos**, de acordo com a arquitetura utilizada no seu Windows. 
+
+2. Ao executar o instalador, aceite os termos de uso marcando a caixa localizada na parte inferior e clique em **Next**.
+![](https://i.imgur.com/MRGwHHA.png)
+
+3. Na tela **Choosing a Setup Type**, marque a opção **Server only** para instalar apenas o MySQL Server e clique em **Next**.
+![](https://i.imgur.com/KyKVr2M.png)
+
+4. Se o instalador exibir a tela **Check Requirements**, será necessário instalar os demais requisitos necessários para a execução do MySQL Server. Para instalá-los, clique no botão **Execute**, aguarde o término da instalação e em seguida clique em **Next**. **Caso não seja exibida esta tela, pule para o passo 5**.
+![](https://i.imgur.com/I3hq3PK.png)
+
+5. Clique em **Execute** para iniciar a instalação. Quando o status da instalação alterar para **Completed**, clique em **Next**.
+![](https://i.imgur.com/IyFr0Nr.png)
+
+6. Em seguida, será feito o processo de configuração do MySQL Server. Clique em **Next** para iniciar.
+![](https://i.imgur.com/QEqx293.png)
+
+7. Na tela **Type and Networking**, mantenha as configurações conforme mostra a imagem abaixo:
+![](https://i.imgur.com/eoSYLPq.png)
+
+8. Em **Accounts and Roles** será configurada a senha do username **root**. Digite `root` nos campos **MySQL Root Password** e **Repeat Password** e clique em **Next**.
+![](https://i.imgur.com/vjVi5Mu.png)
+
+9. Em **Windows Service**, mantenha as configurações padrão do instalador.
+![](https://i.imgur.com/RyRsiC2.png)
+
+10. Na tela **Apply Configuration**, clique no botão **Execute** para aplicar as configurações do servidor MySQL. Quando todos os itens da lista estiverem marcados como concluídos, clique no botão **Finish** e em **Next**.
+![](https://i.imgur.com/JVmOWmc.png)
+
+11. A instalação do MySQL Server foi concluida. Clique em **Finish** para fechar o instalador.
+![](https://i.imgur.com/lEzhJVl.png)
+
+# Instalação do MySQL Workbench 
+Depois de instalado o MySQL Server, será necessário instalar o MySQL Workbench para gerenciar o banco de dados e as tabelas armazenadas do EasyCond. 
+
+1. Faça o download do instalador do MySQL Workbench disponível na seção **Requisitos**, de acordo com a arquitetura utilizada no seu Windows. 
+
+2. Execute o instalador e clique em **Next**.
+
+![](https://i.imgur.com/dMdLsxp.png)
+
+3. Verifique se o diretório está configurado para ser instalado em `C:\Program Files\...` e clique em **Next**.
+![](https://i.imgur.com/gKD86Md.png)
+
+4. Selecione a opção **Complete** para instalar todo o conteúdo necessário do MySQL Workbench e clique em **Next** para iniciar a instalação.
+
+![](https://i.imgur.com/q54Ov7e.png)
+
+5. A instalação do MySQL Workbench foi concluída. Clique em **Finish** para fechar o instalador e executar o Workbench.
+![](https://i.imgur.com/wbka6E1.png)
+
+### Entrando na conexão do MySQL Server no Workbench: 
+
+Ao abrir o MySQL Workbench, será exibido na região **MySQL Connections** a conexão configurada do MySQL Server nomeada como **Local instance MySQL56** com o username `root` e o endereço e porta como `localhost:3306`. 
+![](https://i.imgur.com/0tfRoMn.png)
+
+Clique no **Local instance MySQL56** e digite a senha configurada (`root`) na tela a seguir. Se preferir, você pode salvar a senha marcando a opção **Save password in vault** 
+
+![](https://i.imgur.com/KvEeC9n.png)
+
+Após se conectar com sucesso, será exibido o painel com o editor de querys e a lista de bancos (**Schemas**) disponíveis. É nesse ambiente onde será feito o gerenciamento das tabelas de dados do EasyCond. 
+![](https://i.imgur.com/nDO3z8o.png)
