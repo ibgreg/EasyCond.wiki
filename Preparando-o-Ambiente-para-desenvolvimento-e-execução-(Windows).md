@@ -210,3 +210,12 @@ Clique no **Local instance MySQL56** e digite a senha configurada (`root`) na te
 
 Após se conectar com sucesso, será exibido o painel com o editor de querys e a lista de bancos (**Schemas**) disponíveis. É nesse ambiente onde será feito o gerenciamento das tabelas de dados do EasyCond. 
 ![](https://i.imgur.com/nDO3z8o.png)
+
+# Adicionando a dependência do MySQL Connector para o Tomcat 8 
+
+O EasyCond utiliza o **Spring Framework** para a segurança do sistema, com serviços de autenticação e grupos de privilégio para restrição de funcionalidades. Com o uso desse framework, o gerenciamento da conexão do servidor de banco de dados MySQL deverá ser feita pelo próprio Tomcat, evitando problemas de transação ou de conexão com o banco. 
+
+Para fazer esse gerenciamento no Tomcat, baixe o JAR do **MySQL Connector** disponível no tópico **Requisitos** e mova o arquivo para a pasta **lib** no diretório do Tomcat: 
+![](https://i.imgur.com/Dxwfmmj.png)
+
+**OBS: Alguns navegadores (como o Google Chrome) podem identificar o arquivo JAR como malicioso e impedir o download. Caso isso aconteça, clique no botão Manter para concluir o download.**
