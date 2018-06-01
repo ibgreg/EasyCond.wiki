@@ -15,6 +15,7 @@ Após clonar o repositório com o Git ou baixar o arquivo ZIP e extrair para uma
 ![](https://i.imgur.com/v16XMaN.png)
 
 5. Após o término da importação, o projeto estará disponível na aba **Project Explorer** com a seguinte estrutura abaixo:
+
 ![](https://i.imgur.com/jqlAhzy.png)
 
 # Adicionando e executando o EasyCond no Tomcat integrado do Eclipse
