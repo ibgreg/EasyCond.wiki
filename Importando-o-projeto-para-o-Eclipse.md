@@ -20,7 +20,7 @@ Após clonar o repositório com o Git ou baixar o arquivo ZIP e extrair para uma
 
 # Adicionando e executando o EasyCond no Tomcat integrado do Eclipse
 
-**IMPORTANTE:** Antes de executar o sistema, certifique-se de que o banco de dados `easycond` está criado no MySQL. Caso contrário, crie o banco no **MySQL Workbench** utilizando o script disponível na página **Modelo de Dados**.
+**IMPORTANTE:** Antes de executar o sistema, certifique-se de que o banco de dados `easycond` está criado no MySQL. Caso contrário, crie o banco no **MySQL Workbench** utilizando o script disponível na página [Modelo de Dados](https://github.com/ibgreg/EasyCond/wiki/Modelo-de-Dados).
 
 1. Na aba **Servers** localizada na parte inferior da IDE, clique com o botão direito no servidor do Tomcat 8 e em seguida clique na opção **Add and Remove...**
 
