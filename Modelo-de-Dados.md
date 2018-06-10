@@ -21,3 +21,7 @@
 * assembleia
 * enquete_assembleia
 * votos_enquete
+
+## Script para criação
+
+`Espaço reservado para o script SQL para criação da base`
