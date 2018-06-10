@@ -1,5 +1,5 @@
 # O que é o EasyCond?
-EasyCond é uma plataforma de gerenciamento de condominios que visa ajudar de forma geral o trabalho de um sindico ou gerente, facilitando o controle de recursos e serviços do condominio como, assembléias online, quadro de avisos, reserva de espaços entre outros.
+O EasyCond é uma plataforma de gerenciamento de condomínios que visa ajudar de forma geral o trabalho de um sindico ou administrador e a vida dos condôminos, facilitando o controle de recursos e serviços como: registro de visitantes, quadro de avisos, reserva de espaços, cadastro de eventos e entre outras funcionalidades essenciais para a gestão administrativa do condomínio. Além dessas funções, o projeto tem como diferencial o sistema de assembleia online. Com esse sistema, os síndicos ou administradores poderão cadastrar as pautas abordadas de cada assembleia e os condôminos poderão chegar a uma conclusão sobre a proposta oferecida através de um sistema de votos, tornando assim o processo mais ágil e acessível a qualquer hora e em qualquer dispositivo.
 # Documentos e Scripts
 # Produção Científica
 Italo Gregorio, Weslley Borges, André Dorea, Felipe Torres;
