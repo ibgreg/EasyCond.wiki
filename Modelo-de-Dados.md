@@ -23,5 +23,4 @@
 * votos_enquete
 
 ## Script para criação
-
-`Espaço reservado para o script SQL para criação da base`
+[Script BD EasyCond (Pastebin)](https://pastebin.com/rmi1mRQB)
